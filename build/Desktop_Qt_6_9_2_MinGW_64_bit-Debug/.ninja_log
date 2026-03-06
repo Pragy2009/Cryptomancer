@@ -1,0 +1,14 @@
+# ninja log v6
+74	196	7844091739916467	E:/lab Data privacy/challenging-task-lab/Cipher_Gui/build/Desktop_Qt_6_9_2_MinGW_64_bit-Debug/CMakeFiles/cmake.verify_globs	16e19b9ae5dd3bbd
+192	1099	7841615152260204	Cipher_Gui_autogen/timestamp	1c7802ec9f512534
+192	1099	7841615152260204	Cipher_Gui_autogen/mocs_compilation.cpp	1c7802ec9f512534
+192	1099	7841615152260204	E:/lab Data privacy/challenging-task-lab/Cipher_Gui/build/Desktop_Qt_6_9_2_MinGW_64_bit-Debug/Cipher_Gui_autogen/timestamp	1c7802ec9f512534
+1103	8171	7841615153422391	CMakeFiles/Cipher_Gui.dir/main.cpp.obj	635caf19ca024c0f
+192	1099	7841615152260204	E:/lab Data privacy/challenging-task-lab/Cipher_Gui/build/Desktop_Qt_6_9_2_MinGW_64_bit-Debug/Cipher_Gui_autogen/mocs_compilation.cpp	1c7802ec9f512534
+1099	1175	7841615153392293	CMakeFiles/Cipher_Gui.dir/Cipher_Gui_autogen/mocs_compilation.cpp.obj	d9456920b6856dab
+8171	9076	7841615224097255	Cipher_Gui.exe	cb9736ef002e05fe
+150	1087	7844091753422276	build.ninja	27128892afeb1796
+175	213	7841614965854936	CMakeFiles/clean.additional	baedbe210acaa455
+213	222	7841614966247877	clean	577b940aee94fbd7
+196	1653	7844091753422276	build.ninja	27128892afeb1796
+23	160	7844091755253581	E:/lab Data privacy/challenging-task-lab/Cipher_Gui/build/Desktop_Qt_6_9_2_MinGW_64_bit-Debug/CMakeFiles/cmake.verify_globs	16e19b9ae5dd3bbd

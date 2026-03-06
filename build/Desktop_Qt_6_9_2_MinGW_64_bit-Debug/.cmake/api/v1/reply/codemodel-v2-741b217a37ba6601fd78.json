@@ -1,0 +1,79 @@
+{
+	"configurations" : 
+	[
+		{
+			"directories" : 
+			[
+				{
+					"build" : ".",
+					"hasInstallRule" : true,
+					"jsonFile" : "directory-.-Debug-01ad936479a487778cd1.json",
+					"minimumCMakeVersion" : 
+					{
+						"string" : "3.16"
+					},
+					"projectIndex" : 0,
+					"source" : ".",
+					"targetIndexes" : 
+					[
+						0,
+						1,
+						2
+					]
+				}
+			],
+			"name" : "Debug",
+			"projects" : 
+			[
+				{
+					"directoryIndexes" : 
+					[
+						0
+					],
+					"name" : "Cipher_Gui",
+					"targetIndexes" : 
+					[
+						0,
+						1,
+						2
+					]
+				}
+			],
+			"targets" : 
+			[
+				{
+					"directoryIndex" : 0,
+					"id" : "Cipher_Gui::@6890427a1f51a3e7e1df",
+					"jsonFile" : "target-Cipher_Gui-Debug-a540e12192ebeb995788.json",
+					"name" : "Cipher_Gui",
+					"projectIndex" : 0
+				},
+				{
+					"directoryIndex" : 0,
+					"id" : "Cipher_Gui_autogen::@6890427a1f51a3e7e1df",
+					"jsonFile" : "target-Cipher_Gui_autogen-Debug-7a20c21649a8c5123d09.json",
+					"name" : "Cipher_Gui_autogen",
+					"projectIndex" : 0
+				},
+				{
+					"directoryIndex" : 0,
+					"id" : "Cipher_Gui_autogen_timestamp_deps::@6890427a1f51a3e7e1df",
+					"jsonFile" : "target-Cipher_Gui_autogen_timestamp_deps-Debug-1a09a30b44bfc3941f79.json",
+					"name" : "Cipher_Gui_autogen_timestamp_deps",
+					"projectIndex" : 0
+				}
+			]
+		}
+	],
+	"kind" : "codemodel",
+	"paths" : 
+	{
+		"build" : "E:/lab Data privacy/challenging-task-lab/Cipher_Gui/build/Desktop_Qt_6_9_2_MinGW_64_bit-Debug",
+		"source" : "E:/lab Data privacy/challenging-task-lab/Cipher_Gui"
+	},
+	"version" : 
+	{
+		"major" : 2,
+		"minor" : 7
+	}
+}
